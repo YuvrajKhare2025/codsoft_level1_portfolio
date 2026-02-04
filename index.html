@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Yuvraj | Premium Animated Portfolio</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+    
+  <nav>
+    <h2>Yuvraj.dev</h2>
+    <ul>
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#certificates">Certificates</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+ <header class="hero">
+  <div class="hero-content">
+    <div class="hero-text">
+      <h1>Hello, I'm <span>Yuvraj</span></h1>
+      <p class="typing"></p>
+      <button onclick="scrollToSection('projects')">View Projects</button>
+    </div>
+
+    <!-- 🌸 Ghibli-style Profile Image -->
+    <div class="hero-image">
+      <div class="ring"></div>
+      <img src="Screenshot (91).png" alt="Yuvraj">
+    </div>
+  </div>
+</header>
+
+
+  <section id="about" class="reveal">
+    <h2>About Me</h2>
+    <p>Web developer skilled in frontend and backend basics, learning Java, and familiar with Git, GitHub, and Generative AI tools.
+    </p>
+  </section>
+
+  <section id="skills" class="reveal">
+    <h2>Skills</h2>
+    <div class="skills">
+      <div class="skill">Frontened Developer</div>
+      <div class="skill">Backened Developer</div>
+      <div class="skill">Gen AI tool</div>
+      <div class="skill">Git and GitHub</div>
+    </div>
+  </section>
+
+  <section id="projects" class="reveal">
+    <h2>Projects</h2>
+    <div class="projects">
+      <div class="card">Tic Tac Toe Game</div>
+      <div class="card">Github Profile Viewer</div>
+      <div class="card">🤖  AI bot (play vs computer)</div>
+    </div>
+  </section>
+
+  <!-- ⭐ Certificates Section -->
+  <section id="certificates" class="reveal">
+    <h2>My Certificates</h2>
+    <div class="cert-grid">
+      <img src="certificate.jpg .jpeg" alt="Certificate 1" onclick="openCert(this.src)">
+      <img src="certificate2.jpg.jpeg" alt="Certificate 2" onclick="openCert(this.src)">
+      <img src="certificate4.jpg.jpeg" alt="Certificate 3" onclick="openCert(this.src)">
+     
+    </div>
+  </section>
+
+  <section id="contact" class="reveal">
+    <h2>Contact</h2>
+    <form onsubmit="sendMessage(event)">
+      <input type="text" placeholder="" required>
+      <input type="email" placeholder="" required>
+      <textarea placeholder="Message"></textarea>
+      <button type="submit">Send</button>
+    </form>
+    <p id="msg"></p>
+  </section>
+
+  <!-- Lightbox -->
+  <div id="lightbox" onclick="closeCert()">
+    <img id="lightbox-img" src="">
+  </div>
+
+  <footer>
+    <p>© 2026 Yuvraj Khare</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
